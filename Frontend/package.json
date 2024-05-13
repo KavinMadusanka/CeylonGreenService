@@ -5,10 +5,10 @@
   "main": "Server.js",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "server": "nodemon server.js",
     "client": "npm start --prefix ./interface",
-    "dev": "concurrently \"npm run server\" \"npm run client\""
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\""
   },
   "keywords": [],
   "author": "Ceylonegreen",
